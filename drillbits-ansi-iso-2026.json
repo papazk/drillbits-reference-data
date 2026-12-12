@@ -1,0 +1,2798 @@
+{
+  "license": "MIT",
+  "source": "https://drillbitsplus.com/reports/2026-us-drill-bit-sharpening-and-tooling-index/",
+  "version": "2026-12-11",
+  "standards": [
+    "ASME B94.11M",
+    "ASME B1.1",
+    "ISO 68-1",
+    "ISO 2306",
+    "ISO 273",
+    "ASME B18.2.8",
+    "ANSI B212.15"
+  ],
+  "drillSizes": [
+    {
+      "family": "number",
+      "label": "#80",
+      "inch": 0.0135,
+      "mm": 0.3429,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#79",
+      "inch": 0.0145,
+      "mm": 0.3683,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1/64 inch",
+      "inch": 0.015625,
+      "mm": 0.3969,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#78",
+      "inch": 0.016,
+      "mm": 0.4064,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#77",
+      "inch": 0.018,
+      "mm": 0.4572,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "0.5 mm",
+      "inch": 0.019685,
+      "mm": 0.5,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#76",
+      "inch": 0.02,
+      "mm": 0.508,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#75",
+      "inch": 0.021,
+      "mm": 0.5334,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#74",
+      "inch": 0.0225,
+      "mm": 0.5715,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#73",
+      "inch": 0.024,
+      "mm": 0.6096,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#72",
+      "inch": 0.025,
+      "mm": 0.635,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#71",
+      "inch": 0.026,
+      "mm": 0.6604,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#70",
+      "inch": 0.028,
+      "mm": 0.7112,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#69",
+      "inch": 0.0292,
+      "mm": 0.7417,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#68",
+      "inch": 0.031,
+      "mm": 0.7874,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1/32 inch",
+      "inch": 0.03125,
+      "mm": 0.7937,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#67",
+      "inch": 0.032,
+      "mm": 0.8128,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#66",
+      "inch": 0.033,
+      "mm": 0.8382,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#65",
+      "inch": 0.035,
+      "mm": 0.889,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#64",
+      "inch": 0.036,
+      "mm": 0.9144,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#63",
+      "inch": 0.037,
+      "mm": 0.9398,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#62",
+      "inch": 0.038,
+      "mm": 0.9652,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#61",
+      "inch": 0.039,
+      "mm": 0.9906,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "1 mm",
+      "inch": 0.03937,
+      "mm": 1,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#60",
+      "inch": 0.04,
+      "mm": 1.016,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#59",
+      "inch": 0.041,
+      "mm": 1.0414,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#58",
+      "inch": 0.042,
+      "mm": 1.0668,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#57",
+      "inch": 0.043,
+      "mm": 1.0922,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#56",
+      "inch": 0.0465,
+      "mm": 1.1811,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "3/64 inch",
+      "inch": 0.046875,
+      "mm": 1.1906,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#55",
+      "inch": 0.052,
+      "mm": 1.3208,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#54",
+      "inch": 0.055,
+      "mm": 1.397,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "1.5 mm",
+      "inch": 0.059055,
+      "mm": 1.5,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#53",
+      "inch": 0.0595,
+      "mm": 1.5113,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1/16 inch",
+      "inch": 0.0625,
+      "mm": 1.5875,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#52",
+      "inch": 0.0635,
+      "mm": 1.6129,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#51",
+      "inch": 0.067,
+      "mm": 1.7018,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#50",
+      "inch": 0.07,
+      "mm": 1.778,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#49",
+      "inch": 0.073,
+      "mm": 1.8542,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#48",
+      "inch": 0.076,
+      "mm": 1.9304,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "5/64 inch",
+      "inch": 0.078125,
+      "mm": 1.9844,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#47",
+      "inch": 0.0785,
+      "mm": 1.9939,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "2 mm",
+      "inch": 0.07874,
+      "mm": 2,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#46",
+      "inch": 0.081,
+      "mm": 2.0574,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#45",
+      "inch": 0.082,
+      "mm": 2.0828,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#44",
+      "inch": 0.086,
+      "mm": 2.1844,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#43",
+      "inch": 0.089,
+      "mm": 2.2606,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#42",
+      "inch": 0.0935,
+      "mm": 2.3749,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "3/32 inch",
+      "inch": 0.09375,
+      "mm": 2.3812,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#41",
+      "inch": 0.096,
+      "mm": 2.4384,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#40",
+      "inch": 0.098,
+      "mm": 2.4892,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "2.5 mm",
+      "inch": 0.098425,
+      "mm": 2.5,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#39",
+      "inch": 0.0995,
+      "mm": 2.5273,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#38",
+      "inch": 0.1015,
+      "mm": 2.5781,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#37",
+      "inch": 0.104,
+      "mm": 2.6416,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#36",
+      "inch": 0.1065,
+      "mm": 2.7051,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "7/64 inch",
+      "inch": 0.109375,
+      "mm": 2.7781,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#35",
+      "inch": 0.11,
+      "mm": 2.794,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#34",
+      "inch": 0.111,
+      "mm": 2.8194,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#33",
+      "inch": 0.113,
+      "mm": 2.8702,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#32",
+      "inch": 0.116,
+      "mm": 2.9464,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "3 mm",
+      "inch": 0.11811,
+      "mm": 3,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#31",
+      "inch": 0.12,
+      "mm": 3.048,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1/8 inch",
+      "inch": 0.125,
+      "mm": 3.175,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#30",
+      "inch": 0.1285,
+      "mm": 3.2639,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "3.3 mm",
+      "inch": 0.129921,
+      "mm": 3.3,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#29",
+      "inch": 0.136,
+      "mm": 3.4544,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "3.5 mm",
+      "inch": 0.137795,
+      "mm": 3.5,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#28",
+      "inch": 0.1405,
+      "mm": 3.5687,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "9/64 inch",
+      "inch": 0.140625,
+      "mm": 3.5719,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#27",
+      "inch": 0.144,
+      "mm": 3.6576,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#26",
+      "inch": 0.147,
+      "mm": 3.7338,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#25",
+      "inch": 0.1495,
+      "mm": 3.7973,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#24",
+      "inch": 0.152,
+      "mm": 3.8608,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#23",
+      "inch": 0.154,
+      "mm": 3.9116,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "5/32 inch",
+      "inch": 0.15625,
+      "mm": 3.9688,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#22",
+      "inch": 0.157,
+      "mm": 3.9878,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "4 mm",
+      "inch": 0.15748,
+      "mm": 4,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#21",
+      "inch": 0.159,
+      "mm": 4.0386,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#20",
+      "inch": 0.161,
+      "mm": 4.0894,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "4.2 mm",
+      "inch": 0.165354,
+      "mm": 4.2,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#19",
+      "inch": 0.166,
+      "mm": 4.2164,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#18",
+      "inch": 0.1695,
+      "mm": 4.3053,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "11/64 inch",
+      "inch": 0.171875,
+      "mm": 4.3656,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#17",
+      "inch": 0.173,
+      "mm": 4.3942,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#16",
+      "inch": 0.177,
+      "mm": 4.4958,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "4.5 mm",
+      "inch": 0.177165,
+      "mm": 4.5,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#15",
+      "inch": 0.18,
+      "mm": 4.572,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#14",
+      "inch": 0.182,
+      "mm": 4.6228,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#13",
+      "inch": 0.185,
+      "mm": 4.699,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "3/16 inch",
+      "inch": 0.1875,
+      "mm": 4.7625,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#12",
+      "inch": 0.189,
+      "mm": 4.8006,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#11",
+      "inch": 0.191,
+      "mm": 4.8514,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#10",
+      "inch": 0.1935,
+      "mm": 4.9149,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#9",
+      "inch": 0.196,
+      "mm": 4.9784,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "5 mm",
+      "inch": 0.19685,
+      "mm": 5,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#8",
+      "inch": 0.199,
+      "mm": 5.0546,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#7",
+      "inch": 0.201,
+      "mm": 5.1054,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "13/64 inch",
+      "inch": 0.203125,
+      "mm": 5.1594,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#6",
+      "inch": 0.204,
+      "mm": 5.1816,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#5",
+      "inch": 0.2055,
+      "mm": 5.2197,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#4",
+      "inch": 0.209,
+      "mm": 5.3086,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#3",
+      "inch": 0.213,
+      "mm": 5.4102,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "5.5 mm",
+      "inch": 0.216535,
+      "mm": 5.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "7/32 inch",
+      "inch": 0.21875,
+      "mm": 5.5562,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#2",
+      "inch": 0.221,
+      "mm": 5.6134,
+      "aliases": []
+    },
+    {
+      "family": "number",
+      "label": "#1",
+      "inch": 0.228,
+      "mm": 5.7912,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter A",
+      "inch": 0.234,
+      "mm": 5.9436,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "15/64 inch",
+      "inch": 0.234375,
+      "mm": 5.9531,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "6 mm",
+      "inch": 0.23622,
+      "mm": 6,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter B",
+      "inch": 0.238,
+      "mm": 6.0452,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter C",
+      "inch": 0.242,
+      "mm": 6.1468,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter D",
+      "inch": 0.246,
+      "mm": 6.2484,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1/4 inch",
+      "inch": 0.25,
+      "mm": 6.35,
+      "aliases": [
+        "letter E"
+      ]
+    },
+    {
+      "family": "metric",
+      "label": "6.5 mm",
+      "inch": 0.255906,
+      "mm": 6.5,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter F",
+      "inch": 0.257,
+      "mm": 6.5278,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter G",
+      "inch": 0.261,
+      "mm": 6.6294,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "17/64 inch",
+      "inch": 0.265625,
+      "mm": 6.7469,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter H",
+      "inch": 0.266,
+      "mm": 6.7564,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "6.8 mm",
+      "inch": 0.267717,
+      "mm": 6.8,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter I",
+      "inch": 0.272,
+      "mm": 6.9088,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "7 mm",
+      "inch": 0.275591,
+      "mm": 7,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter J",
+      "inch": 0.277,
+      "mm": 7.0358,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter K",
+      "inch": 0.281,
+      "mm": 7.1374,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "9/32 inch",
+      "inch": 0.28125,
+      "mm": 7.1437,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter L",
+      "inch": 0.29,
+      "mm": 7.366,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter M",
+      "inch": 0.295,
+      "mm": 7.493,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "7.5 mm",
+      "inch": 0.295276,
+      "mm": 7.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "19/64 inch",
+      "inch": 0.296875,
+      "mm": 7.5406,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter N",
+      "inch": 0.302,
+      "mm": 7.6708,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "5/16 inch",
+      "inch": 0.3125,
+      "mm": 7.9375,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "8 mm",
+      "inch": 0.314961,
+      "mm": 8,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter O",
+      "inch": 0.316,
+      "mm": 8.0264,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter P",
+      "inch": 0.323,
+      "mm": 8.2042,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "21/64 inch",
+      "inch": 0.328125,
+      "mm": 8.3344,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter Q",
+      "inch": 0.332,
+      "mm": 8.4328,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "8.5 mm",
+      "inch": 0.334646,
+      "mm": 8.5,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter R",
+      "inch": 0.339,
+      "mm": 8.6106,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "11/32 inch",
+      "inch": 0.34375,
+      "mm": 8.7312,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter S",
+      "inch": 0.348,
+      "mm": 8.8392,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "9 mm",
+      "inch": 0.354331,
+      "mm": 9,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter T",
+      "inch": 0.358,
+      "mm": 9.0932,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "23/64 inch",
+      "inch": 0.359375,
+      "mm": 9.1281,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter U",
+      "inch": 0.368,
+      "mm": 9.3472,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "9.5 mm",
+      "inch": 0.374016,
+      "mm": 9.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "3/8 inch",
+      "inch": 0.375,
+      "mm": 9.525,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter V",
+      "inch": 0.377,
+      "mm": 9.5758,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter W",
+      "inch": 0.386,
+      "mm": 9.8044,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "25/64 inch",
+      "inch": 0.390625,
+      "mm": 9.9219,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "10 mm",
+      "inch": 0.393701,
+      "mm": 10,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter X",
+      "inch": 0.397,
+      "mm": 10.0838,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "10.2 mm",
+      "inch": 0.401575,
+      "mm": 10.2,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter Y",
+      "inch": 0.404,
+      "mm": 10.2616,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "13/32 inch",
+      "inch": 0.40625,
+      "mm": 10.3187,
+      "aliases": []
+    },
+    {
+      "family": "letter",
+      "label": "letter Z",
+      "inch": 0.413,
+      "mm": 10.4902,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "10.5 mm",
+      "inch": 0.413386,
+      "mm": 10.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "27/64 inch",
+      "inch": 0.421875,
+      "mm": 10.7156,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "11 mm",
+      "inch": 0.433071,
+      "mm": 11,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "7/16 inch",
+      "inch": 0.4375,
+      "mm": 11.1125,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "11.5 mm",
+      "inch": 0.452756,
+      "mm": 11.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "29/64 inch",
+      "inch": 0.453125,
+      "mm": 11.5094,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "15/32 inch",
+      "inch": 0.46875,
+      "mm": 11.9063,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "12 mm",
+      "inch": 0.472441,
+      "mm": 12,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "31/64 inch",
+      "inch": 0.484375,
+      "mm": 12.3031,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "12.5 mm",
+      "inch": 0.492126,
+      "mm": 12.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1/2 inch",
+      "inch": 0.5,
+      "mm": 12.7,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "13 mm",
+      "inch": 0.511811,
+      "mm": 13,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "33/64 inch",
+      "inch": 0.515625,
+      "mm": 13.0969,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "17/32 inch",
+      "inch": 0.53125,
+      "mm": 13.4937,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "13.5 mm",
+      "inch": 0.531496,
+      "mm": 13.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "35/64 inch",
+      "inch": 0.546875,
+      "mm": 13.8906,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "14 mm",
+      "inch": 0.551181,
+      "mm": 14,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "9/16 inch",
+      "inch": 0.5625,
+      "mm": 14.2875,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "14.5 mm",
+      "inch": 0.570866,
+      "mm": 14.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "37/64 inch",
+      "inch": 0.578125,
+      "mm": 14.6844,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "15 mm",
+      "inch": 0.590551,
+      "mm": 15,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "19/32 inch",
+      "inch": 0.59375,
+      "mm": 15.0812,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "39/64 inch",
+      "inch": 0.609375,
+      "mm": 15.4781,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "15.5 mm",
+      "inch": 0.610236,
+      "mm": 15.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "5/8 inch",
+      "inch": 0.625,
+      "mm": 15.875,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "16 mm",
+      "inch": 0.629921,
+      "mm": 16,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "41/64 inch",
+      "inch": 0.640625,
+      "mm": 16.2719,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "16.5 mm",
+      "inch": 0.649606,
+      "mm": 16.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "21/32 inch",
+      "inch": 0.65625,
+      "mm": 16.6687,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "17 mm",
+      "inch": 0.669291,
+      "mm": 17,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "43/64 inch",
+      "inch": 0.671875,
+      "mm": 17.0656,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "11/16 inch",
+      "inch": 0.6875,
+      "mm": 17.4625,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "17.5 mm",
+      "inch": 0.688976,
+      "mm": 17.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "45/64 inch",
+      "inch": 0.703125,
+      "mm": 17.8594,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "18 mm",
+      "inch": 0.708661,
+      "mm": 18,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "23/32 inch",
+      "inch": 0.71875,
+      "mm": 18.2562,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "18.5 mm",
+      "inch": 0.728346,
+      "mm": 18.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "47/64 inch",
+      "inch": 0.734375,
+      "mm": 18.6531,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "19 mm",
+      "inch": 0.748031,
+      "mm": 19,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "3/4 inch",
+      "inch": 0.75,
+      "mm": 19.05,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "49/64 inch",
+      "inch": 0.765625,
+      "mm": 19.4469,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "19.5 mm",
+      "inch": 0.767717,
+      "mm": 19.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "25/32 inch",
+      "inch": 0.78125,
+      "mm": 19.8438,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "20 mm",
+      "inch": 0.787402,
+      "mm": 20,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "51/64 inch",
+      "inch": 0.796875,
+      "mm": 20.2406,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "20.5 mm",
+      "inch": 0.807087,
+      "mm": 20.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "13/16 inch",
+      "inch": 0.8125,
+      "mm": 20.6375,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "21 mm",
+      "inch": 0.826772,
+      "mm": 21,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "53/64 inch",
+      "inch": 0.828125,
+      "mm": 21.0344,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "27/32 inch",
+      "inch": 0.84375,
+      "mm": 21.4312,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "21.5 mm",
+      "inch": 0.846457,
+      "mm": 21.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "55/64 inch",
+      "inch": 0.859375,
+      "mm": 21.8281,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "22 mm",
+      "inch": 0.866142,
+      "mm": 22,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "7/8 inch",
+      "inch": 0.875,
+      "mm": 22.225,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "22.5 mm",
+      "inch": 0.885827,
+      "mm": 22.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "57/64 inch",
+      "inch": 0.890625,
+      "mm": 22.6219,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "23 mm",
+      "inch": 0.905512,
+      "mm": 23,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "29/32 inch",
+      "inch": 0.90625,
+      "mm": 23.0187,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "59/64 inch",
+      "inch": 0.921875,
+      "mm": 23.4156,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "23.5 mm",
+      "inch": 0.925197,
+      "mm": 23.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "15/16 inch",
+      "inch": 0.9375,
+      "mm": 23.8125,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "24 mm",
+      "inch": 0.944882,
+      "mm": 24,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "61/64 inch",
+      "inch": 0.953125,
+      "mm": 24.2094,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "24.5 mm",
+      "inch": 0.964567,
+      "mm": 24.5,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "31/32 inch",
+      "inch": 0.96875,
+      "mm": 24.6062,
+      "aliases": []
+    },
+    {
+      "family": "metric",
+      "label": "25 mm",
+      "inch": 0.984252,
+      "mm": 25,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "63/64 inch",
+      "inch": 0.984375,
+      "mm": 25.0031,
+      "aliases": []
+    },
+    {
+      "family": "fractional",
+      "label": "1 inch",
+      "inch": 1,
+      "mm": 25.4,
+      "aliases": []
+    }
+  ],
+  "tapDrills": [
+    {
+      "name": "#4-40 UNC",
+      "system": "unc",
+      "drillLabel": "#43",
+      "inch": 0.089,
+      "mm": 2.261
+    },
+    {
+      "name": "#6-32 UNC",
+      "system": "unc",
+      "drillLabel": "#36",
+      "inch": 0.1065,
+      "mm": 2.705
+    },
+    {
+      "name": "#8-32 UNC",
+      "system": "unc",
+      "drillLabel": "#29",
+      "inch": 0.136,
+      "mm": 3.454
+    },
+    {
+      "name": "#10-24 UNC",
+      "system": "unc",
+      "drillLabel": "#25",
+      "inch": 0.1495,
+      "mm": 3.797
+    },
+    {
+      "name": "#10-32 UNF",
+      "system": "unf",
+      "drillLabel": "#21",
+      "inch": 0.159,
+      "mm": 4.039
+    },
+    {
+      "name": "1/4-20 UNC",
+      "system": "unc",
+      "drillLabel": "#7",
+      "inch": 0.201,
+      "mm": 5.105
+    },
+    {
+      "name": "1/4-28 UNF",
+      "system": "unf",
+      "drillLabel": "#3",
+      "inch": 0.213,
+      "mm": 5.41
+    },
+    {
+      "name": "5/16-18 UNC",
+      "system": "unc",
+      "drillLabel": "letter F",
+      "inch": 0.257,
+      "mm": 6.528
+    },
+    {
+      "name": "5/16-24 UNF",
+      "system": "unf",
+      "drillLabel": "letter I",
+      "inch": 0.272,
+      "mm": 6.909
+    },
+    {
+      "name": "3/8-16 UNC",
+      "system": "unc",
+      "drillLabel": "5/16 inch",
+      "inch": 0.3125,
+      "mm": 7.938
+    },
+    {
+      "name": "3/8-24 UNF",
+      "system": "unf",
+      "drillLabel": "letter Q",
+      "inch": 0.332,
+      "mm": 8.433
+    },
+    {
+      "name": "7/16-14 UNC",
+      "system": "unc",
+      "drillLabel": "letter U",
+      "inch": 0.368,
+      "mm": 9.347
+    },
+    {
+      "name": "7/16-20 UNF",
+      "system": "unf",
+      "drillLabel": "25/64 inch",
+      "inch": 0.390625,
+      "mm": 9.922
+    },
+    {
+      "name": "1/2-13 UNC",
+      "system": "unc",
+      "drillLabel": "27/64 inch",
+      "inch": 0.421875,
+      "mm": 10.716
+    },
+    {
+      "name": "1/2-20 UNF",
+      "system": "unf",
+      "drillLabel": "29/64 inch",
+      "inch": 0.453125,
+      "mm": 11.509
+    },
+    {
+      "name": "5/8-11 UNC",
+      "system": "unc",
+      "drillLabel": "17/32 inch",
+      "inch": 0.53125,
+      "mm": 13.494
+    },
+    {
+      "name": "5/8-18 UNF",
+      "system": "unf",
+      "drillLabel": "37/64 inch",
+      "inch": 0.578125,
+      "mm": 14.684
+    },
+    {
+      "name": "3/4-10 UNC",
+      "system": "unc",
+      "drillLabel": "21/32 inch",
+      "inch": 0.65625,
+      "mm": 16.669
+    },
+    {
+      "name": "1-8 UNC",
+      "system": "unc",
+      "drillLabel": "7/8 inch",
+      "inch": 0.875,
+      "mm": 22.225
+    },
+    {
+      "name": "M2 × 0.4",
+      "system": "metric",
+      "drillLabel": "1.6 mm",
+      "inch": 0.062992,
+      "mm": 1.6
+    },
+    {
+      "name": "M2.5 × 0.45",
+      "system": "metric",
+      "drillLabel": "2.05 mm",
+      "inch": 0.080709,
+      "mm": 2.05
+    },
+    {
+      "name": "M3 × 0.5",
+      "system": "metric",
+      "drillLabel": "2.5 mm",
+      "inch": 0.098425,
+      "mm": 2.5
+    },
+    {
+      "name": "M4 × 0.7",
+      "system": "metric",
+      "drillLabel": "3.3 mm",
+      "inch": 0.129921,
+      "mm": 3.3
+    },
+    {
+      "name": "M5 × 0.8",
+      "system": "metric",
+      "drillLabel": "4.2 mm",
+      "inch": 0.165354,
+      "mm": 4.2
+    },
+    {
+      "name": "M6 × 1.0",
+      "system": "metric",
+      "drillLabel": "5 mm",
+      "inch": 0.19685,
+      "mm": 5
+    },
+    {
+      "name": "M7 × 1.0",
+      "system": "metric",
+      "drillLabel": "6 mm",
+      "inch": 0.23622,
+      "mm": 6
+    },
+    {
+      "name": "M8 × 1.25",
+      "system": "metric",
+      "drillLabel": "6.8 mm",
+      "inch": 0.267717,
+      "mm": 6.8
+    },
+    {
+      "name": "M8 × 1.0",
+      "system": "metric",
+      "drillLabel": "7 mm",
+      "inch": 0.275591,
+      "mm": 7
+    },
+    {
+      "name": "M10 × 1.5",
+      "system": "metric",
+      "drillLabel": "8.5 mm",
+      "inch": 0.334646,
+      "mm": 8.5
+    },
+    {
+      "name": "M10 × 1.25",
+      "system": "metric",
+      "drillLabel": "8.8 mm",
+      "inch": 0.346457,
+      "mm": 8.8
+    },
+    {
+      "name": "M12 × 1.75",
+      "system": "metric",
+      "drillLabel": "10.2 mm",
+      "inch": 0.401575,
+      "mm": 10.2
+    },
+    {
+      "name": "M12 × 1.25",
+      "system": "metric",
+      "drillLabel": "10.8 mm",
+      "inch": 0.425197,
+      "mm": 10.8
+    },
+    {
+      "name": "M14 × 2.0",
+      "system": "metric",
+      "drillLabel": "12 mm",
+      "inch": 0.472441,
+      "mm": 12
+    },
+    {
+      "name": "M16 × 2.0",
+      "system": "metric",
+      "drillLabel": "14 mm",
+      "inch": 0.551181,
+      "mm": 14
+    },
+    {
+      "name": "M18 × 2.5",
+      "system": "metric",
+      "drillLabel": "15.5 mm",
+      "inch": 0.610236,
+      "mm": 15.5
+    },
+    {
+      "name": "M20 × 2.5",
+      "system": "metric",
+      "drillLabel": "17.5 mm",
+      "inch": 0.688976,
+      "mm": 17.5
+    }
+  ],
+  "woodScrewsAndLags": [
+    {
+      "id": "ws-2",
+      "label": "#2 Wood Screw",
+      "shankIn": 0.086,
+      "softPilot": "3/64\"",
+      "softIn": 0.046875,
+      "hardPilot": "1/16\"",
+      "hardIn": 0.0625,
+      "clearance": "3/32\"",
+      "clearIn": 0.09375,
+      "cskIn": 0.172,
+      "note": "Small hinges & trim; use hand screwdriver to avoid stripping."
+    },
+    {
+      "id": "ws-4",
+      "label": "#4 Wood Screw",
+      "shankIn": 0.112,
+      "softPilot": "1/16\"",
+      "softIn": 0.0625,
+      "hardPilot": "5/64\"",
+      "hardIn": 0.078125,
+      "clearance": "1/8\"",
+      "clearIn": 0.125,
+      "cskIn": 0.225,
+      "note": "Light cabinet hardware and drawer slides."
+    },
+    {
+      "id": "ws-6",
+      "label": "#6 Wood Screw",
+      "shankIn": 0.138,
+      "softPilot": "5/64\"",
+      "softIn": 0.078125,
+      "hardPilot": "3/32\"",
+      "hardIn": 0.09375,
+      "clearance": "9/64\"",
+      "clearIn": 0.140625,
+      "cskIn": 0.279,
+      "note": "Standard trim, light brackets, and cabinet face frames."
+    },
+    {
+      "id": "ws-8",
+      "label": "#8 Wood Screw",
+      "shankIn": 0.164,
+      "softPilot": "3/32\"",
+      "softIn": 0.09375,
+      "hardPilot": "7/64\"",
+      "hardIn": 0.109375,
+      "clearance": "11/64\"",
+      "clearIn": 0.171875,
+      "cskIn": 0.332,
+      "note": "Most common woodworking & deck screw; drill 11/64\" shank clearance in top board to pull joints tight."
+    },
+    {
+      "id": "ws-10",
+      "label": "#10 Wood Screw",
+      "shankIn": 0.19,
+      "softPilot": "7/64\"",
+      "softIn": 0.109375,
+      "hardPilot": "1/8\"",
+      "hardIn": 0.125,
+      "clearance": "3/16\"",
+      "clearIn": 0.1875,
+      "cskIn": 0.385,
+      "note": "Heavy framing, stair treads, and exterior ledger work; lubricate with beeswax in oak/maple."
+    },
+    {
+      "id": "ws-12",
+      "label": "#12 Wood Screw",
+      "shankIn": 0.216,
+      "softPilot": "1/8\"",
+      "softIn": 0.125,
+      "hardPilot": "9/64\"",
+      "hardIn": 0.140625,
+      "clearance": "7/32\"",
+      "clearIn": 0.21875,
+      "cskIn": 0.438,
+      "note": "Heavy timber joinery and gate hinges."
+    },
+    {
+      "id": "ws-14",
+      "label": "#14 Wood Screw",
+      "shankIn": 0.242,
+      "softPilot": "9/64\"",
+      "softIn": 0.140625,
+      "hardPilot": "5/32\"",
+      "hardIn": 0.15625,
+      "clearance": "1/4\"",
+      "clearIn": 0.25,
+      "cskIn": 0.491,
+      "note": "Structural heavy wood screw; always pre-drill full shank clearance in hardwood."
+    },
+    {
+      "id": "ws-16",
+      "label": "#16 Wood Screw",
+      "shankIn": 0.268,
+      "softPilot": "5/32\"",
+      "softIn": 0.15625,
+      "hardPilot": "11/64\"",
+      "hardIn": 0.171875,
+      "clearance": "9/32\"",
+      "clearIn": 0.28125,
+      "cskIn": 0.544,
+      "note": "Timber framing and heavy benchtop assembly."
+    },
+    {
+      "id": "lag-1-4",
+      "label": "1/4\" Lag Bolt",
+      "isLag": true,
+      "shankIn": 0.25,
+      "softPilot": "5/32\"",
+      "softIn": 0.15625,
+      "hardPilot": "3/16\"",
+      "hardIn": 0.1875,
+      "clearance": "1/4\"",
+      "clearIn": 0.25,
+      "cskIn": 0.438,
+      "note": "Pre-drill full thread length at root pilot; wax threads in dense oak or ipe."
+    },
+    {
+      "id": "lag-5-16",
+      "label": "5/16\" Lag Bolt",
+      "isLag": true,
+      "shankIn": 0.3125,
+      "softPilot": "3/16\"",
+      "softIn": 0.1875,
+      "hardPilot": "7/32\"",
+      "hardIn": 0.21875,
+      "clearance": "5/16\"",
+      "clearIn": 0.3125,
+      "cskIn": 0.5,
+      "note": "Standard deck railing and pergola post lag screw."
+    },
+    {
+      "id": "lag-3-8",
+      "label": "3/8\" Lag Bolt",
+      "isLag": true,
+      "shankIn": 0.375,
+      "softPilot": "7/32\"",
+      "softIn": 0.21875,
+      "hardPilot": "1/4\"",
+      "hardIn": 0.25,
+      "clearance": "3/8\"",
+      "clearIn": 0.375,
+      "cskIn": 0.563,
+      "note": "Heavy ledger & TV wall mount stud lag; verify stud center before boring."
+    },
+    {
+      "id": "lag-1-2",
+      "label": "1/2\" Lag Bolt",
+      "isLag": true,
+      "shankIn": 0.5,
+      "softPilot": "5/16\"",
+      "softIn": 0.3125,
+      "hardPilot": "3/8\"",
+      "hardIn": 0.375,
+      "clearance": "1/2\"",
+      "clearIn": 0.5,
+      "cskIn": 0.75,
+      "note": "Structural beam lag bolt; use washer under hex head and ratchet—never overdrive with impact."
+    }
+  ],
+  "masonryAnchors": [
+    {
+      "id": "tapcon-3-16",
+      "label": "3/16\" Tapcon Concrete Screw",
+      "category": "tapcon",
+      "anchorDiaIn": 0.1875,
+      "bitLabel": "5/32\"",
+      "bitIn": 0.15625,
+      "bitSpec": "5/32\" ANSI B212.15 carbide masonry bit (exact tolerance)",
+      "minEmbedIn": 1,
+      "maxEmbedIn": 1.75,
+      "dustPocketIn": 0.25,
+      "driver": "1/4\" hex head or #2 Phillips · Standard drill/driver with clutch",
+      "warning": "NEVER use a 3/16\" drill bit for a 3/16\" Tapcon or the screw will spin freely. Blow/vacuum dust out and stop as soon as the head seats—impact drivers frequently snap 3/16\" Tapcons."
+    },
+    {
+      "id": "tapcon-1-4",
+      "label": "1/4\" Tapcon Concrete Screw",
+      "category": "tapcon",
+      "anchorDiaIn": 0.25,
+      "bitLabel": "3/16\"",
+      "bitIn": 0.1875,
+      "bitSpec": "3/16\" ANSI B212.15 carbide masonry bit (exact tolerance)",
+      "minEmbedIn": 1,
+      "maxEmbedIn": 1.75,
+      "dustPocketIn": 0.25,
+      "driver": "5/16\" hex head or #3 Phillips · Drill/driver on low gear",
+      "warning": "A 1/4\" Tapcon uses a 3/16\" masonry bit—NEVER a 1/4\" bit! Drill at least 1/4\" deeper than embedment for dust clearance, and blow out dust before driving."
+    },
+    {
+      "id": "tapcon-3-8-ldt",
+      "label": "3/8\" Tapcon+ / Large Diameter (LDT)",
+      "category": "tapcon",
+      "anchorDiaIn": 0.375,
+      "bitLabel": "5/16\"",
+      "bitIn": 0.3125,
+      "bitSpec": "5/16\" SDS-Plus ANSI B212.15 carbide bit",
+      "minEmbedIn": 1.5,
+      "maxEmbedIn": 3,
+      "dustPocketIn": 0.5,
+      "driver": "9/16\" hex socket · Low-RPM rotary hammer for drilling",
+      "warning": "Drill 1/2\" past screw tip depth and brush/blow hole clean twice. Check minimum edge distance (≥3\") in cured concrete."
+    },
+    {
+      "id": "tapcon-1-2-ldt",
+      "label": "1/2\" Tapcon+ / Large Diameter (LDT)",
+      "category": "tapcon",
+      "anchorDiaIn": 0.5,
+      "bitLabel": "7/16\"",
+      "bitIn": 0.4375,
+      "bitSpec": "7/16\" SDS-Plus 4-cutter carbide bit",
+      "minEmbedIn": 2,
+      "maxEmbedIn": 4,
+      "dustPocketIn": 0.5,
+      "driver": "3/4\" hex socket · Rotary hammer required",
+      "warning": "Requires 4-cutter SDS-Plus bit to prevent egg-shaped holes around rebar; clean dust thoroughly before installation."
+    },
+    {
+      "id": "wedge-1-4",
+      "label": "1/4\" Concrete Wedge Anchor",
+      "category": "wedge",
+      "anchorDiaIn": 0.25,
+      "bitLabel": "1/4\"",
+      "bitIn": 0.25,
+      "bitSpec": "1/4\" ANSI carbide masonry bit (matches nominal anchor diameter)",
+      "minEmbedIn": 1.125,
+      "maxEmbedIn": 2.25,
+      "dustPocketIn": 0.5,
+      "driver": "7/16\" wrench · Solid concrete only (never hollow block)",
+      "warning": "Wedge anchors match the nominal bit size (1/4\" bit for 1/4\" anchor). Never install wedge anchors in brick or hollow CMU block."
+    },
+    {
+      "id": "wedge-3-8",
+      "label": "3/8\" Concrete Wedge Anchor",
+      "category": "wedge",
+      "anchorDiaIn": 0.375,
+      "bitLabel": "3/8\"",
+      "bitIn": 0.375,
+      "bitSpec": "3/8\" ANSI SDS-Plus carbide bit (matches nominal anchor diameter)",
+      "minEmbedIn": 1.5,
+      "maxEmbedIn": 3,
+      "dustPocketIn": 0.5,
+      "driver": "9/16\" wrench · Torque to manufacturer spec (typically 25–30 ft-lbs)",
+      "warning": "Drill 1/2\" deeper than embedment so anchor can be hammered flush if ever abandoned."
+    },
+    {
+      "id": "wedge-1-2",
+      "label": "1/2\" Concrete Wedge Anchor",
+      "category": "wedge",
+      "anchorDiaIn": 0.5,
+      "bitLabel": "1/2\"",
+      "bitIn": 0.5,
+      "bitSpec": "1/2\" ANSI SDS-Plus 4-cutter carbide bit",
+      "minEmbedIn": 2.25,
+      "maxEmbedIn": 4,
+      "dustPocketIn": 0.5,
+      "driver": "3/4\" wrench · Torque ~45–55 ft-lbs in solid concrete",
+      "warning": "Maintain ≥3.5\" edge distance and ≥4.5\" anchor spacing in normal-weight concrete."
+    },
+    {
+      "id": "sleeve-3-8",
+      "label": "3/8\" Masonry Sleeve Anchor (Brick / Block)",
+      "category": "sleeve",
+      "anchorDiaIn": 0.375,
+      "bitLabel": "3/8\"",
+      "bitIn": 0.375,
+      "bitSpec": "3/8\" carbide masonry bit (rotary-only in hollow brick/CMU)",
+      "minEmbedIn": 1.25,
+      "maxEmbedIn": 2.5,
+      "dustPocketIn": 0.5,
+      "driver": "1/2\" wrench · Approved for brick, block, and concrete",
+      "warning": "Switch rotary hammer to drill-only mode in brittle hollow clay brick so the back face does not blow out."
+    },
+    {
+      "id": "drywall-toggle-1-4",
+      "label": "1/4\" Heavy-Duty Toggle Bolt (Drywall / Hollow Wall)",
+      "category": "drywall",
+      "anchorDiaIn": 0.25,
+      "bitLabel": "1/2\" (SnapToggle) or 5/8\" (Spring Wing)",
+      "bitIn": 0.5,
+      "bitSpec": "1/2\" twist or spade bit (SnapToggle) · 5/8\" for standard spring toggle",
+      "minEmbedIn": 0.5,
+      "maxEmbedIn": 2,
+      "dustPocketIn": 0,
+      "driver": "Check stud/wire finder before boring 1/2\"–5/8\" hole",
+      "warning": "Verify toggle brand on package: Toggler SnapToggle 1/4\" needs a 1/2\" hole while classic spring-wing 1/4\" toggles need 5/8\"."
+    }
+  ],
+  "boltClearances": [
+    {
+      "id": "imp-4",
+      "system": "imperial",
+      "label": "#4 (0.112\")",
+      "majorIn": 0.112,
+      "close": "#32 (0.1160\")",
+      "normal": "#31 (0.1200\")",
+      "loose": "#30 (0.1285\")",
+      "cbore": "7/32\" × 0.112\"",
+      "csk": "82° × 0.262\""
+    },
+    {
+      "id": "imp-6",
+      "system": "imperial",
+      "label": "#6 (0.138\")",
+      "majorIn": 0.138,
+      "close": "#27 (0.1440\")",
+      "normal": "#26 (0.1470\")",
+      "loose": "#25 (0.1495\")",
+      "cbore": "1/4\" × 0.138\"",
+      "csk": "82° × 0.320\""
+    },
+    {
+      "id": "imp-8",
+      "system": "imperial",
+      "label": "#8 (0.164\")",
+      "majorIn": 0.164,
+      "close": "#18 (0.1695\")",
+      "normal": "#17 (0.1730\")",
+      "loose": "#16 (0.1770\")",
+      "cbore": "5/16\" × 0.164\"",
+      "csk": "82° × 0.376\""
+    },
+    {
+      "id": "imp-10",
+      "system": "imperial",
+      "label": "#10 (0.190\")",
+      "majorIn": 0.19,
+      "close": "#9 (0.1960\")",
+      "normal": "#8 (0.1990\")",
+      "loose": "#7 (0.2010\")",
+      "cbore": "11/32\" × 0.190\"",
+      "csk": "82° × 0.427\""
+    },
+    {
+      "id": "imp-1-4",
+      "system": "imperial",
+      "label": "1/4\" (0.250\")",
+      "majorIn": 0.25,
+      "close": "F (0.2570\")",
+      "normal": "17/64\" (0.2656\")",
+      "loose": "H (0.2660\")",
+      "cbore": "13/32\" × 0.250\"",
+      "csk": "82° × 0.531\""
+    },
+    {
+      "id": "imp-5-16",
+      "system": "imperial",
+      "label": "5/16\" (0.3125\")",
+      "majorIn": 0.3125,
+      "close": "P (0.3230\")",
+      "normal": "21/64\" (0.3281\")",
+      "loose": "Q (0.3320\")",
+      "cbore": "1/2\" × 0.313\"",
+      "csk": "82° × 0.656\""
+    },
+    {
+      "id": "imp-3-8",
+      "system": "imperial",
+      "label": "3/8\" (0.375\")",
+      "majorIn": 0.375,
+      "close": "W (0.3860\")",
+      "normal": "25/64\" (0.3906\")",
+      "loose": "X (0.3970\")",
+      "cbore": "19/32\" × 0.375\"",
+      "csk": "82° × 0.781\""
+    },
+    {
+      "id": "imp-7-16",
+      "system": "imperial",
+      "label": "7/16\" (0.4375\")",
+      "majorIn": 0.4375,
+      "close": "29/64\" (0.4531\")",
+      "normal": "15/32\" (0.4688\")",
+      "loose": "31/64\" (0.4844\")",
+      "cbore": "11/16\" × 0.438\"",
+      "csk": "82° × 0.875\""
+    },
+    {
+      "id": "imp-1-2",
+      "system": "imperial",
+      "label": "1/2\" (0.500\")",
+      "majorIn": 0.5,
+      "close": "33/64\" (0.5156\")",
+      "normal": "17/32\" (0.5313\")",
+      "loose": "35/64\" (0.5469\")",
+      "cbore": "25/32\" × 0.500\"",
+      "csk": "82° × 0.969\""
+    },
+    {
+      "id": "imp-5-8",
+      "system": "imperial",
+      "label": "5/8\" (0.625\")",
+      "majorIn": 0.625,
+      "close": "41/64\" (0.6406\")",
+      "normal": "21/32\" (0.6563\")",
+      "loose": "43/64\" (0.6719\")",
+      "cbore": "15/16\" × 0.625\"",
+      "csk": "82° × 1.188\""
+    },
+    {
+      "id": "imp-3-4",
+      "system": "imperial",
+      "label": "3/4\" (0.750\")",
+      "majorIn": 0.75,
+      "close": "49/64\" (0.7656\")",
+      "normal": "25/32\" (0.7813\")",
+      "loose": "51/64\" (0.7969\")",
+      "cbore": "1-1/8\" × 0.750\"",
+      "csk": "82° × 1.375\""
+    },
+    {
+      "id": "met-m3",
+      "system": "metric",
+      "label": "M3 (3.0 mm)",
+      "majorIn": 0.11811023622047245,
+      "close": "3.2 mm (#30)",
+      "normal": "3.4 mm (#29)",
+      "loose": "3.6 mm (9/64\")",
+      "cbore": "6.0 mm × 3.4 mm",
+      "csk": "90° × 6.6 mm"
+    },
+    {
+      "id": "met-m4",
+      "system": "metric",
+      "label": "M4 (4.0 mm)",
+      "majorIn": 0.15748031496062992,
+      "close": "4.3 mm (#18)",
+      "normal": "4.5 mm (#16)",
+      "loose": "4.8 mm (3/16\")",
+      "cbore": "8.0 mm × 4.4 mm",
+      "csk": "90° × 8.8 mm"
+    },
+    {
+      "id": "met-m5",
+      "system": "metric",
+      "label": "M5 (5.0 mm)",
+      "majorIn": 0.1968503937007874,
+      "close": "5.3 mm (#5)",
+      "normal": "5.5 mm (7/32\")",
+      "loose": "5.8 mm (#1)",
+      "cbore": "10.0 mm × 5.4 mm",
+      "csk": "90° × 11.0 mm"
+    },
+    {
+      "id": "met-m6",
+      "system": "metric",
+      "label": "M6 (6.0 mm)",
+      "majorIn": 0.2362204724409449,
+      "close": "6.4 mm (1/4\")",
+      "normal": "6.6 mm (G)",
+      "loose": "7.0 mm (I)",
+      "cbore": "11.0 mm × 6.4 mm",
+      "csk": "90° × 13.2 mm"
+    },
+    {
+      "id": "met-m8",
+      "system": "metric",
+      "label": "M8 (8.0 mm)",
+      "majorIn": 0.31496062992125984,
+      "close": "8.4 mm (Q)",
+      "normal": "9.0 mm (23/64\")",
+      "loose": "10.0 mm (25/64\")",
+      "cbore": "14.5 mm × 8.6 mm",
+      "csk": "90° × 17.6 mm"
+    },
+    {
+      "id": "met-m10",
+      "system": "metric",
+      "label": "M10 (10.0 mm)",
+      "majorIn": 0.3937007874015748,
+      "close": "10.5 mm (27/64\")",
+      "normal": "11.0 mm (7/16\")",
+      "loose": "12.0 mm (15/32\")",
+      "cbore": "17.5 mm × 10.6 mm",
+      "csk": "90° × 21.5 mm"
+    },
+    {
+      "id": "met-m12",
+      "system": "metric",
+      "label": "M12 (12.0 mm)",
+      "majorIn": 0.4724409448818898,
+      "close": "13.0 mm (33/64\")",
+      "normal": "13.5 mm (17/32\")",
+      "loose": "14.5 mm (37/64\")",
+      "cbore": "20.0 mm × 12.6 mm",
+      "csk": "90° × 25.5 mm"
+    },
+    {
+      "id": "met-m16",
+      "system": "metric",
+      "label": "M16 (16.0 mm)",
+      "majorIn": 0.6299212598425197,
+      "close": "17.0 mm (43/64\")",
+      "normal": "17.5 mm (11/16\")",
+      "loose": "18.5 mm (47/64\")",
+      "cbore": "26.0 mm × 16.6 mm",
+      "csk": "90° × 32.5 mm"
+    }
+  ],
+  "brokenBoltAndHelicoil": [
+    {
+      "id": "6-32",
+      "group": "imperial",
+      "label": "#6-32 UNC",
+      "majorIn": 0.138,
+      "minorIn": 0.104,
+      "lhPilot": "5/64\"",
+      "lhIn": 0.078125,
+      "peelBit": "#37 (0.1040\")",
+      "peelIn": 0.104,
+      "spiral": "#1 (5/64\" drill)",
+      "spline": "Use Left-Hand Drill First (too thin for spline)",
+      "helicoil": {
+        "drill": "#25 (0.1495\")",
+        "tap": "#6-32 STI"
+      },
+      "timesert": {
+        "drill": "#24 (0.1520\")",
+        "kit": "Time-Sert 0632"
+      }
+    },
+    {
+      "id": "8-32",
+      "group": "imperial",
+      "label": "#8-32 UNC",
+      "majorIn": 0.164,
+      "minorIn": 0.13,
+      "lhPilot": "3/32\"",
+      "lhIn": 0.09375,
+      "peelBit": "#30 (0.1285\")",
+      "peelIn": 0.1285,
+      "spiral": "#1 (5/64\"–3/32\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "#16 (0.1770\") or 11/64\"",
+        "tap": "#8-32 STI"
+      },
+      "timesert": {
+        "drill": "11/64\" (0.1719\")",
+        "kit": "Time-Sert 0832"
+      }
+    },
+    {
+      "id": "10-24",
+      "group": "imperial",
+      "label": "#10-24 UNC",
+      "majorIn": 0.19,
+      "minorIn": 0.145,
+      "lhPilot": "7/64\"",
+      "lhIn": 0.109375,
+      "peelBit": "#27 (0.1440\")",
+      "peelIn": 0.144,
+      "spiral": "#2 (7/64\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "#7 (0.2010\") or 13/64\"",
+        "tap": "#10-24 STI"
+      },
+      "timesert": {
+        "drill": "13/64\" (0.2031\")",
+        "kit": "Time-Sert 1024"
+      }
+    },
+    {
+      "id": "10-32",
+      "group": "imperial",
+      "label": "#10-32 UNF",
+      "majorIn": 0.19,
+      "minorIn": 0.156,
+      "lhPilot": "7/64\"",
+      "lhIn": 0.109375,
+      "peelBit": "5/32\" (0.1563\")",
+      "peelIn": 0.1563,
+      "spiral": "#2 (7/64\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "#8 (0.1990\") or 13/64\"",
+        "tap": "#10-32 STI"
+      },
+      "timesert": {
+        "drill": "13/64\" (0.2031\")",
+        "kit": "Time-Sert 1032"
+      }
+    },
+    {
+      "id": "1-4-20",
+      "group": "imperial",
+      "label": "1/4-20 UNC",
+      "majorIn": 0.25,
+      "minorIn": 0.196,
+      "lhPilot": "1/8\"",
+      "lhIn": 0.125,
+      "peelBit": "#10 (0.1935\")",
+      "peelIn": 0.1935,
+      "spiral": "#2 (7/64\"–1/8\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "17/64\" (0.2656\")",
+        "tap": "1/4-20 STI"
+      },
+      "timesert": {
+        "drill": "17/64\" (0.2656\")",
+        "kit": "Time-Sert 0140"
+      }
+    },
+    {
+      "id": "1-4-28",
+      "group": "imperial",
+      "label": "1/4-28 UNF",
+      "majorIn": 0.25,
+      "minorIn": 0.211,
+      "lhPilot": "1/8\"",
+      "lhIn": 0.125,
+      "peelBit": "#4 (0.2090\")",
+      "peelIn": 0.209,
+      "spiral": "#2 (1/8\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "17/64\" (0.2656\")",
+        "tap": "1/4-28 STI"
+      },
+      "timesert": {
+        "drill": "17/64\" (0.2656\")",
+        "kit": "Time-Sert 0148"
+      }
+    },
+    {
+      "id": "5-16-18",
+      "group": "imperial",
+      "label": "5/16-18 UNC",
+      "majorIn": 0.3125,
+      "minorIn": 0.252,
+      "lhPilot": "5/32\"",
+      "lhIn": 0.15625,
+      "peelBit": "1/4\" (0.2500\")",
+      "peelIn": 0.25,
+      "spiral": "#3 (5/32\" drill)",
+      "spline": "5/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "21/64\" (0.3281\")",
+        "tap": "5/16-18 STI"
+      },
+      "timesert": {
+        "drill": "21/64\" (0.3281\")",
+        "kit": "Time-Sert 0561"
+      }
+    },
+    {
+      "id": "5-16-24",
+      "group": "imperial",
+      "label": "5/16-24 UNF",
+      "majorIn": 0.3125,
+      "minorIn": 0.267,
+      "lhPilot": "5/32\"",
+      "lhIn": 0.15625,
+      "peelBit": "G (0.2610\")",
+      "peelIn": 0.261,
+      "spiral": "#3 (5/32\" drill)",
+      "spline": "5/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "21/64\" (0.3281\")",
+        "tap": "5/16-24 STI"
+      },
+      "timesert": {
+        "drill": "21/64\" (0.3281\")",
+        "kit": "Time-Sert 0562"
+      }
+    },
+    {
+      "id": "3-8-16",
+      "group": "imperial",
+      "label": "3/8-16 UNC",
+      "majorIn": 0.375,
+      "minorIn": 0.307,
+      "lhPilot": "3/16\"",
+      "lhIn": 0.1875,
+      "peelBit": "N (0.3020\")",
+      "peelIn": 0.302,
+      "spiral": "#4 (1/4\" max) or #3 (5/32\")",
+      "spline": "3/16\" Multi-Spline",
+      "helicoil": {
+        "drill": "25/64\" (0.3906\")",
+        "tap": "3/8-16 STI"
+      },
+      "timesert": {
+        "drill": "25/64\" (0.3906\")",
+        "kit": "Time-Sert 0381"
+      }
+    },
+    {
+      "id": "3-8-24",
+      "group": "imperial",
+      "label": "3/8-24 UNF",
+      "majorIn": 0.375,
+      "minorIn": 0.33,
+      "lhPilot": "3/16\"",
+      "lhIn": 0.1875,
+      "peelBit": "21/64\" (0.3281\")",
+      "peelIn": 0.3281,
+      "spiral": "#4 (1/4\" drill)",
+      "spline": "3/16\"–7/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "25/64\" (0.3906\")",
+        "tap": "3/8-24 STI"
+      },
+      "timesert": {
+        "drill": "25/64\" (0.3906\")",
+        "kit": "Time-Sert 0382"
+      }
+    },
+    {
+      "id": "7-16-14",
+      "group": "imperial",
+      "label": "7/16-14 UNC",
+      "majorIn": 0.4375,
+      "minorIn": 0.36,
+      "lhPilot": "7/32\"",
+      "lhIn": 0.21875,
+      "peelBit": "T (0.3580\")",
+      "peelIn": 0.358,
+      "spiral": "#4 (1/4\" drill)",
+      "spline": "7/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "29/64\" (0.4531\")",
+        "tap": "7/16-14 STI"
+      },
+      "timesert": {
+        "drill": "29/64\" (0.4531\")",
+        "kit": "Time-Sert 0761"
+      }
+    },
+    {
+      "id": "1-2-13",
+      "group": "imperial",
+      "label": "1/2-13 UNC",
+      "majorIn": 0.5,
+      "minorIn": 0.417,
+      "lhPilot": "1/4\"",
+      "lhIn": 0.25,
+      "peelBit": "Z (0.4130\") or 13/32\"",
+      "peelIn": 0.413,
+      "spiral": "#5 (19/64\" drill)",
+      "spline": "1/4\"–9/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "17/32\" (0.5313\")",
+        "tap": "1/2-13 STI"
+      },
+      "timesert": {
+        "drill": "33/64\" (0.5156\")",
+        "kit": "Time-Sert 0121"
+      }
+    },
+    {
+      "id": "5-8-11",
+      "group": "imperial",
+      "label": "5/8-11 UNC",
+      "majorIn": 0.625,
+      "minorIn": 0.527,
+      "lhPilot": "5/16\"",
+      "lhIn": 0.3125,
+      "peelBit": "33/64\" (0.5156\")",
+      "peelIn": 0.5156,
+      "spiral": "#6 (13/32\" drill)",
+      "spline": "3/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "21/32\" (0.6563\")",
+        "tap": "5/8-11 STI"
+      },
+      "timesert": {
+        "drill": "41/64\" (0.6406\")",
+        "kit": "Time-Sert 0581"
+      }
+    },
+    {
+      "id": "3-4-10",
+      "group": "imperial",
+      "label": "3/4-10 UNC",
+      "majorIn": 0.75,
+      "minorIn": 0.642,
+      "lhPilot": "3/8\"",
+      "lhIn": 0.375,
+      "peelBit": "5/8\" (0.6250\")",
+      "peelIn": 0.625,
+      "spiral": "#6 (13/32\"–7/16\" drill)",
+      "spline": "7/16\" Multi-Spline",
+      "helicoil": {
+        "drill": "25/32\" (0.7813\")",
+        "tap": "3/4-10 STI"
+      },
+      "timesert": {
+        "drill": "49/64\" (0.7656\")",
+        "kit": "Time-Sert 0341"
+      }
+    },
+    {
+      "id": "m4",
+      "group": "metric",
+      "label": "M4 × 0.7",
+      "majorIn": 0.15748031496062992,
+      "minorIn": 0.12755905511811025,
+      "lhPilot": "2.0 mm (5/64\")",
+      "lhIn": 0.07874015748031496,
+      "peelBit": "3.2 mm (1/8\")",
+      "peelIn": 0.12598425196850396,
+      "spiral": "#1 (5/64\" drill)",
+      "spline": "Left-hand drill preferred (thin wall)",
+      "helicoil": {
+        "drill": "4.2 mm (#19)",
+        "tap": "M4 × 0.7 STI"
+      },
+      "timesert": {
+        "drill": "4.2 mm",
+        "kit": "Time-Sert 1407"
+      }
+    },
+    {
+      "id": "m5",
+      "group": "metric",
+      "label": "M5 × 0.8",
+      "majorIn": 0.1968503937007874,
+      "minorIn": 0.1625984251968504,
+      "lhPilot": "2.5 mm (3/32\")",
+      "lhIn": 0.0984251968503937,
+      "peelBit": "4.0 mm (5/32\")",
+      "peelIn": 0.15748031496062992,
+      "spiral": "#2 (7/64\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "5.2 mm (#5)",
+        "tap": "M5 × 0.8 STI"
+      },
+      "timesert": {
+        "drill": "5.2 mm",
+        "kit": "Time-Sert 1508"
+      }
+    },
+    {
+      "id": "m6",
+      "group": "metric",
+      "label": "M6 × 1.0",
+      "majorIn": 0.2362204724409449,
+      "minorIn": 0.19370078740157481,
+      "lhPilot": "3.0 mm (1/8\")",
+      "lhIn": 0.11811023622047245,
+      "peelBit": "4.8 mm (3/16\")",
+      "peelIn": 0.1889763779527559,
+      "spiral": "#2 (7/64\"–1/8\" drill)",
+      "spline": "1/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "6.3 mm (1/4\")",
+        "tap": "M6 × 1.0 STI"
+      },
+      "timesert": {
+        "drill": "6.3 mm (1/4\")",
+        "kit": "Time-Sert 1610"
+      }
+    },
+    {
+      "id": "m8",
+      "group": "metric",
+      "label": "M8 × 1.25",
+      "majorIn": 0.31496062992125984,
+      "minorIn": 0.2618110236220473,
+      "lhPilot": "4.0 mm (5/32\")",
+      "lhIn": 0.15748031496062992,
+      "peelBit": "6.5 mm (1/4\")",
+      "peelIn": 0.2559055118110236,
+      "spiral": "#3 (5/32\" drill)",
+      "spline": "5/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "8.3 mm (21/64\")",
+        "tap": "M8 × 1.25 STI"
+      },
+      "timesert": {
+        "drill": "8.3 mm (21/64\")",
+        "kit": "Time-Sert 1812"
+      }
+    },
+    {
+      "id": "m10",
+      "group": "metric",
+      "label": "M10 × 1.5",
+      "majorIn": 0.3937007874015748,
+      "minorIn": 0.32992125984251974,
+      "lhPilot": "5.0 mm (3/16\")",
+      "lhIn": 0.1968503937007874,
+      "peelBit": "8.2 mm (21/64\")",
+      "peelIn": 0.3228346456692913,
+      "spiral": "#4 (1/4\" drill)",
+      "spline": "3/16\"–7/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "10.4 mm (13/32\")",
+        "tap": "M10 × 1.5 STI"
+      },
+      "timesert": {
+        "drill": "10.5 mm (27/64\")",
+        "kit": "Time-Sert 1015"
+      }
+    },
+    {
+      "id": "m12",
+      "group": "metric",
+      "label": "M12 × 1.75",
+      "majorIn": 0.4724409448818898,
+      "minorIn": 0.39803149606299215,
+      "lhPilot": "6.5 mm (1/4\")",
+      "lhIn": 0.2559055118110236,
+      "peelBit": "10.0 mm (25/64\")",
+      "peelIn": 0.3937007874015748,
+      "spiral": "#5 (19/64\" drill)",
+      "spline": "1/4\"–9/32\" Multi-Spline",
+      "helicoil": {
+        "drill": "12.5 mm (31/64\")",
+        "tap": "M12 × 1.75 STI"
+      },
+      "timesert": {
+        "drill": "12.5 mm (31/64\")",
+        "kit": "Time-Sert 1217"
+      }
+    },
+    {
+      "id": "m14",
+      "group": "metric",
+      "label": "M14 × 2.0",
+      "majorIn": 0.5511811023622047,
+      "minorIn": 0.46574803149606303,
+      "lhPilot": "7.5 mm (19/64\")",
+      "lhIn": 0.29527559055118113,
+      "peelBit": "11.5 mm (29/64\")",
+      "peelIn": 0.45275590551181105,
+      "spiral": "#5 (19/64\" drill)",
+      "spline": "5/16\" Multi-Spline",
+      "helicoil": {
+        "drill": "14.5 mm (37/64\")",
+        "tap": "M14 × 2.0 STI"
+      },
+      "timesert": {
+        "drill": "14.5 mm (37/64\")",
+        "kit": "Time-Sert 1420"
+      }
+    },
+    {
+      "id": "m16",
+      "group": "metric",
+      "label": "M16 × 2.0",
+      "majorIn": 0.6299212598425197,
+      "minorIn": 0.544488188976378,
+      "lhPilot": "8.5 mm (11/32\")",
+      "lhIn": 0.3346456692913386,
+      "peelBit": "13.5 mm (17/32\")",
+      "peelIn": 0.531496062992126,
+      "spiral": "#6 (13/32\" drill)",
+      "spline": "3/8\" Multi-Spline",
+      "helicoil": {
+        "drill": "16.5 mm (21/32\")",
+        "tap": "M16 × 2.0 STI"
+      },
+      "timesert": {
+        "drill": "16.5 mm (21/32\")",
+        "kit": "Time-Sert 1620"
+      }
+    }
+  ]
+}
